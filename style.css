@@ -1,0 +1,30 @@
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f3f3f3;
+	text-align: center;
+	margin-top: 50px;
+}
+
+.game-container {
+	background-color: white;
+	display: inline-block;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+button {
+	font-size: 16px;
+	padding: 8px 20px;
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+button:hover{
+	background-color: lightblue;
+}
+
+#result {
+	margin-top: 20px;
+	font-size: 20px;
+}
